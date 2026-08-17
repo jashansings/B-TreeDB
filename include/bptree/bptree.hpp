@@ -56,7 +56,7 @@ class BPTree {
     Node* firstLeftNode(Node* cursor);
     void destroyTree(Node* node);                          // Helper function for cleanup
 
-   public:
+  public:
     BPTree();
     BPTree(int degreeInternal, int degreeLeaf);
     ~BPTree();  // Destructor for proper cleanup
@@ -67,6 +67,7 @@ class BPTree {
     void display(Node* cursor);
     void seqDisplay(Node* cursor);
     void search(int key);
+    void rangeSearch(int lowerKey, int upperKey);
     void insert(int key, FILE* filePtr);
     void removeKey(int key);
     void removeInternal(int x, Node* cursor, Node* child);

@@ -34,6 +34,10 @@ target_include_directories(bptree PUBLIC
 add_executable(bptree_demo src/main.cpp)
 target_link_libraries(bptree_demo bptree)
 
+# Range query performance benchmark
+add_executable(bptree_benchmark benchmark/range_benchmark.cpp)
+target_link_libraries(bptree_benchmark bptree)
+
 # Create DBFiles directory
 file(MAKE_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/DBFiles)
 
